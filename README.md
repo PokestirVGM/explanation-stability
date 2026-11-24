@@ -4,10 +4,10 @@ We wanted to know whether rewording a question changes the reason a model gives 
 
 ## Repository & frozen version
 
-The report snapshot is [`report-v3`](https://github.com/PokestirVGM/ams691-explanation-stability/tree/report-v3). Clone that version and open the project folder:
+The report code and saved data are frozen at [`report-v2`](https://github.com/PokestirVGM/ams691-explanation-stability/tree/report-v2). Clone that version and open the project folder:
 
 ```sh
-git clone --branch report-v3 https://github.com/PokestirVGM/ams691-explanation-stability.git
+git clone --branch report-v2 https://github.com/PokestirVGM/ams691-explanation-stability.git
 cd ams691-explanation-stability
 ```
 
@@ -37,7 +37,7 @@ Run all cells in [Analysis.ipynb](Analysis.ipynb). For **Table 1**, take each mo
 
 ## Verification & ownership
 
-The notebook checks 18 chats, 1,800 responses, and 1,477 eligible pairs. Table 1 should match these values.
+The saved collection contains 1,800 responses from 18 chats. The notebook checks that every one of the 1,477 eligible pairs has a final label. Table 1 should match these values.
 
 | Model | Matched questions | Paraphrase minus repeat |
 | --- | ---: | ---: |
