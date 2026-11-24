@@ -1,23 +1,29 @@
 # Stability of LLM Explanations
 
-We asked whether rewording a science question changes the reason a model gives. We compared paraphrases with word-for-word repeats and included only pairs where the model chose the same answer.
+We wanted to know whether rewording a question changes the reason a model gives for the same answer. We used 100 ARC-Challenge science questions and compared paraphrases with word-for-word repeats. The repeats show how often the reason changes even with identical wording.
 
 ## Repository & frozen version
 
-Use [`report-v2`](https://github.com/PokestirVGM/ams691-explanation-stability/tree/report-v2) for the report. After cloning the repo, run `git checkout --detach report-v2`.
+The report snapshot is [`report-v3`](https://github.com/PokestirVGM/ams691-explanation-stability/tree/report-v3). Clone that version and open the project folder:
+
+```sh
+git clone --branch report-v3 https://github.com/PokestirVGM/ams691-explanation-stability.git
+cd ams691-explanation-stability
+```
 
 ## Architecture & execution path
 
-- `Experiment Desk.html` collected the model replies. `experiment.py` checks the response export, builds the comparison pairs, and prepares the blinded review packets. It uses `full_set.py` and `review-template.html`.
-- `score_pairs.py` proposed labels and calculated text similarity. `resolve_labels.py` applied review corrections. `Analysis.json` contains the original scores and final labels.
+- We used [Experiment Desk.html](Experiment%20Desk.html) to copy question sets into the chat apps and paste the replies back in. The desk saved the raw replies and split them into answers and explanations. The completed export is [Collected responses.json](Collected%20responses.json).
+- [experiment.py](experiment.py) pairs the first original-wording response with each repeat and paraphrase. It marks which pairs have valid responses with the same answer and prepares the blinded review packets.
+- [score_pairs.py](score_pairs.py) uses DeBERTa to propose labels and MiniLM to measure text similarity. [resolve_labels.py](resolve_labels.py) applies the review corrections. [Analysis.json](Analysis.json) keeps the original scores and the final labels.
 
 ## Environment & dependencies
 
-Use Python 3.12 and Jupyter Notebook. The figure was made with Matplotlib 3.11.2.
+We used Python 3.12.14 and Matplotlib 3.11.2. Jupyter opens the notebook. After setup, the analysis runs offline using the saved responses and labels.
 
 ## Reproduction procedure
 
-From the repo folder, run:
+From the project folder, run:
 
 ```sh
 python3.12 -m venv .venv
@@ -25,12 +31,18 @@ python3.12 -m venv .venv
 .venv/bin/python -m notebook Analysis.ipynb
 ```
 
-On Windows, use `.venv\Scripts\python.exe` for the last two commands.
+On Windows, use `py -3.12` for the first command and `.venv\Scripts\python.exe` for the next two.
 
-Run all cells. The notebook uses the two saved JSON files. For **Table 1**, read `n_questions` and multiply `difference` by 100 to get percentage points. **Figure 1** is saved as `Results.png`.
+Run all cells in [Analysis.ipynb](Analysis.ipynb). For **Table 1**, take each model’s `n_questions` and multiply `difference` by 100 to get percentage points. The last cell saves **Figure 1** as `Results.png`. Its right panel uses the saved MiniLM summaries.
 
 ## Verification & ownership
 
-The notebook checks 18 chats, 1,800 responses, and 1,477 eligible pairs. Table 1 should give **+1.0**, **−4.6**, and **−8.2** percentage points for GPT-6.1 Sol, Sonnet 5.5, and 3.8 Flash, respectively.
+The notebook checks 18 chats, 1,800 responses, and 1,477 eligible pairs. Table 1 should match these values.
+
+| Model | Matched questions | Paraphrase minus repeat |
+| --- | ---: | ---: |
+| GPT-6.1 Sol | 99 | +1.0 pp |
+| Sonnet 5.5 | 98 | −4.6 pp |
+| 3.8 Flash | 100 | −8.2 pp |
 
 Nicholas Giambalvo collected the responses. The report authors are Nicholas Giambalvo, Vir Pathak, and Joseph Agbamoro.
