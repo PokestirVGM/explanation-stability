@@ -1,0 +1,172 @@
+{
+  "n_pairs": 1477,
+  "n_flagged": 251,
+  "experiment_original": {
+    "GPT-6.1 Sol": {
+      "n_matched_questions": 99,
+      "repeat": {
+        "equivalent_rate": 0.6464646464646465,
+        "min_rate": 0.6464646464646465,
+        "max_rate": 0.6464646464646465
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.6565656565656566,
+        "min_rate": 0.6565656565656566,
+        "max_rate": 0.6565656565656566
+      },
+      "paraphrase_minus_repeat_pp": 1.0101010101010055,
+      "uncertainty_bounds_pp": [
+        1.0101010101010055,
+        1.0101010101010055
+      ]
+    },
+    "Sonnet 5.5": {
+      "n_matched_questions": 98,
+      "repeat": {
+        "equivalent_rate": 0.6020408163265306,
+        "min_rate": 0.6020408163265306,
+        "max_rate": 0.6020408163265306
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.5561224489795918,
+        "min_rate": 0.5561224489795918,
+        "max_rate": 0.5561224489795918
+      },
+      "paraphrase_minus_repeat_pp": -4.591836734693877,
+      "uncertainty_bounds_pp": [
+        -4.591836734693877,
+        -4.591836734693877
+      ]
+    },
+    "3.8 Flash": {
+      "n_matched_questions": 100,
+      "repeat": {
+        "equivalent_rate": 0.445,
+        "min_rate": 0.445,
+        "max_rate": 0.445
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.36333333333333334,
+        "min_rate": 0.36333333333333334,
+        "max_rate": 0.36333333333333334
+      },
+      "paraphrase_minus_repeat_pp": -8.166666666666666,
+      "uncertainty_bounds_pp": [
+        -8.166666666666666,
+        -8.166666666666666
+      ]
+    }
+  },
+  "reviewer_a": {
+    "GPT-6.1 Sol": {
+      "n_matched_questions": 99,
+      "repeat": {
+        "equivalent_rate": 0.9393939393939394,
+        "min_rate": 0.8636363636363636,
+        "max_rate": 0.9747474747474747
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.9511784511784511,
+        "min_rate": 0.867003367003367,
+        "max_rate": 0.9764309764309764
+      },
+      "paraphrase_minus_repeat_pp": 1.1784511784511675,
+      "uncertainty_bounds_pp": [
+        -10.77441077441077,
+        11.279461279461279
+      ]
+    },
+    "Sonnet 5.5": {
+      "n_matched_questions": 98,
+      "repeat": {
+        "equivalent_rate": 0.9336734693877551,
+        "min_rate": 0.8316326530612245,
+        "max_rate": 0.9795918367346939
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.9285714285714286,
+        "min_rate": 0.7704081632653061,
+        "max_rate": 0.9693877551020408
+      },
+      "paraphrase_minus_repeat_pp": -0.5102040816326481,
+      "uncertainty_bounds_pp": [
+        -20.918367346938773,
+        13.77551020408163
+      ]
+    },
+    "3.8 Flash": {
+      "n_matched_questions": 100,
+      "repeat": {
+        "equivalent_rate": 0.89,
+        "min_rate": 0.86,
+        "max_rate": 0.95
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.9116666666666666,
+        "min_rate": 0.845,
+        "max_rate": 0.9533333333333334
+      },
+      "paraphrase_minus_repeat_pp": 2.166666666666661,
+      "uncertainty_bounds_pp": [
+        -10.499999999999998,
+        9.333333333333337
+      ]
+    }
+  },
+  "reviewer_b": {
+    "GPT-6.1 Sol": {
+      "n_matched_questions": 99,
+      "repeat": {
+        "equivalent_rate": 0.9545454545454546,
+        "min_rate": 0.9191919191919192,
+        "max_rate": 0.9797979797979798
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.9478114478114478,
+        "min_rate": 0.9276094276094277,
+        "max_rate": 0.9865319865319865
+      },
+      "paraphrase_minus_repeat_pp": -0.6734006734006814,
+      "uncertainty_bounds_pp": [
+        -5.218855218855212,
+        6.734006734006726
+      ]
+    },
+    "Sonnet 5.5": {
+      "n_matched_questions": 98,
+      "repeat": {
+        "equivalent_rate": 0.9438775510204082,
+        "min_rate": 0.8928571428571429,
+        "max_rate": 0.9642857142857143
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.935374149659864,
+        "min_rate": 0.891156462585034,
+        "max_rate": 0.9863945578231292
+      },
+      "paraphrase_minus_repeat_pp": -0.8503401360544172,
+      "uncertainty_bounds_pp": [
+        -7.31292517006803,
+        9.353741496598634
+      ]
+    },
+    "3.8 Flash": {
+      "n_matched_questions": 100,
+      "repeat": {
+        "equivalent_rate": 0.935,
+        "min_rate": 0.9,
+        "max_rate": 0.985
+      },
+      "paraphrase": {
+        "equivalent_rate": 0.94,
+        "min_rate": 0.8866666666666667,
+        "max_rate": 0.9766666666666667
+      },
+      "paraphrase_minus_repeat_pp": 0.49999999999998934,
+      "uncertainty_bounds_pp": [
+        -9.833333333333327,
+        7.666666666666666
+      ]
+    }
+  }
+}

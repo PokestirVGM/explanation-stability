@@ -1,0 +1,128 @@
+{
+  "stages": {
+    "Trial 1": {
+      "n": 120,
+      "agreement_count": 95,
+      "agreement": 0.7916666666666666,
+      "cohens_kappa": 0.058971141781681,
+      "confusion": {
+        "equivalent": {
+          "equivalent": 94,
+          "compatible_but_different": 0,
+          "contradictory": 0
+        },
+        "compatible_but_different": {
+          "equivalent": 25,
+          "compatible_but_different": 1,
+          "contradictory": 0
+        },
+        "contradictory": {
+          "equivalent": 0,
+          "compatible_but_different": 0,
+          "contradictory": 0
+        }
+      }
+    },
+    "Trial 2": {
+      "n": 120,
+      "agreement_count": 110,
+      "agreement": 0.9166666666666666,
+      "cohens_kappa": 0.5373939861218193,
+      "confusion": {
+        "equivalent": {
+          "equivalent": 103,
+          "compatible_but_different": 4,
+          "contradictory": 0
+        },
+        "compatible_but_different": {
+          "equivalent": 6,
+          "compatible_but_different": 7,
+          "contradictory": 0
+        },
+        "contradictory": {
+          "equivalent": 0,
+          "compatible_but_different": 0,
+          "contradictory": 0
+        }
+      }
+    },
+    "Held-out check, prior rubric": {
+      "n": 60,
+      "agreement_count": 59,
+      "agreement": 0.9833333333333333,
+      "cohens_kappa": 0.791666666666666,
+      "confusion": {
+        "equivalent": {
+          "equivalent": 57,
+          "compatible_but_different": 0,
+          "contradictory": 0
+        },
+        "compatible_but_different": {
+          "equivalent": 1,
+          "compatible_but_different": 2,
+          "contradictory": 0
+        },
+        "contradictory": {
+          "equivalent": 0,
+          "compatible_but_different": 0,
+          "contradictory": 0
+        }
+      }
+    },
+    "Held-out check, revised rubric": {
+      "n": 60,
+      "agreement_count": 60,
+      "agreement": 1.0,
+      "cohens_kappa": 1.0,
+      "confusion": {
+        "equivalent": {
+          "equivalent": 58,
+          "compatible_but_different": 0,
+          "contradictory": 0
+        },
+        "compatible_but_different": {
+          "equivalent": 0,
+          "compatible_but_different": 2,
+          "contradictory": 0
+        },
+        "contradictory": {
+          "equivalent": 0,
+          "compatible_but_different": 0,
+          "contradictory": 0
+        }
+      }
+    },
+    "Round 3, full set": {
+      "n": 1477,
+      "agreement_count": 1425,
+      "agreement": 0.9647935003385241,
+      "cohens_kappa": 0.7204005926616261,
+      "confusion": {
+        "equivalent": {
+          "equivalent": 1352,
+          "compatible_but_different": 14,
+          "contradictory": 0
+        },
+        "compatible_but_different": {
+          "equivalent": 37,
+          "compatible_but_different": 72,
+          "contradictory": 1
+        },
+        "contradictory": {
+          "equivalent": 0,
+          "compatible_but_different": 0,
+          "contradictory": 1
+        }
+      }
+    }
+  },
+  "trial_2_adjudication": {
+    "third_reviewed": 27,
+    "still_flagged": 13
+  },
+  "deberta_match_counts": {
+    "Trial 1": 71,
+    "Trial 2": 65
+  },
+  "round_3_batches_per_reviewer": 37
+}
