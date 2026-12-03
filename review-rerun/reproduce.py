@@ -56,11 +56,12 @@ def main():
     print(f"Round 3 review sessions: {2 * batches} ({batches} per reviewer)")
     print(f"Round 3 flagged pairs: {n_flagged}")
 
-    print("\nParaphrase minus repeat, percentage points")
-    print("Source model      Original     GPT     Opus")
-    for model in full["experiment_original"]:
-        values = [difference(full[source][model]) for source in SOURCES]
-        print(f"{model:17} {values[0]:+7.1f} {values[1]:+8.1f} {values[2]:+8.1f}")
+    for title, summary in (("All eligible pairs", full), ("Correct reference only", full["correct_reference_subset"])):
+        print(f"\n{title} · paraphrase minus repeat, percentage points")
+        print("Source model      Original     GPT     Opus")
+        for model in summary["experiment_original"]:
+            values = [difference(summary[source][model]) for source in SOURCES]
+            print(f"{model:17} {values[0]:+7.1f} {values[1]:+8.1f} {values[2]:+8.1f}")
 
     for trial, n_matched in agreement["deberta_match_counts"].items():
         n_reviewed = agreement["stages"][trial]["n"]

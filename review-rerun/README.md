@@ -25,7 +25,7 @@ python3 review-rerun/reproduce.py
 ```
 
 - [Agreement counts](agreement.json) records the reviewer label cross-tabulations for both development trials, both held-out rubric checks, and the full-set review. The script recomputes agreement and Cohen’s κ from these tables.
-- [Full-set summary](summary.json) gives the mean equivalence rates for matched questions, their differences in percentage points, and the uncertainty bounds. The script verifies the plotted differences and bounds from the saved condition rates. Reviewer A is GPT and reviewer B is Opus.
+- [Full-set summary](summary.json) gives the mean equivalence rates for matched questions, their differences in percentage points, and the uncertainty bounds. The script verifies the plotted differences and bounds from the saved condition rates. It also gives the correct-reference sensitivity results and the number of matched questions with an incorrect reference answer. Reviewer A is GPT and reviewer B is Opus.
 - [Figure 2](AMS691-Final-Results.png) shows the full-set reviewer estimates alongside the original differences. The [analysis notebook](../Analysis.ipynb) displays the figure and runs the aggregate checks.
 
 The repository contains the aggregate Round 3 data. The underlying reviewer packets and individual judgments are held with the project records.
