@@ -4,11 +4,12 @@ We wanted to know whether rewording a question changes the reason a model gives 
 
 ## Repository & frozen version
 
-The original scoring workflow is frozen at [`report-v2`](https://github.com/PokestirVGM/explanation-stability/tree/report-v2) (commit `7248471`). The current branch includes the final [review rerun](review-rerun), based on the same saved responses.
+The original scoring workflow is frozen at [`report-v2`](https://github.com/PokestirVGM/explanation-stability/tree/report-v2) (commit `7248471`). The final reviewer analysis and Figure 2 are frozen at [`a8840d9`](https://github.com/PokestirVGM/explanation-stability/commit/a8840d9d8f0773ad208f46943ccdb399d03bdec8), based on the same saved responses. The checkout below includes Table 1, both figures, and the Round 3 verification script.
 
 ```sh
 git clone https://github.com/PokestirVGM/explanation-stability.git
 cd explanation-stability
+git checkout --detach a8840d9
 ```
 
 ## Architecture & execution path
@@ -51,7 +52,7 @@ python3 review-rerun/reproduce.py
 | Sonnet 5.5 | −4.6 pp | −0.5 pp | −0.9 pp |
 | 3.8 Flash | −8.2 pp | +2.2 pp | +0.5 pp |
 
-Values show mean explanation equivalence after paraphrasing minus identical repeats, with equal weight for each matched question. See [Figure 2](review-rerun/AMS691-Final-Results.png), the [machine-readable results](review-rerun/summary.json), and the [review methods and agreement counts](review-rerun/README.md).
+Values show mean explanation equivalence after paraphrasing minus identical repeats, with equal weight for each matched question. See [Figure 2](review-rerun/AMS691-Final-Results.png), the [machine-readable results](review-rerun/summary.json), and the [review methods and agreement counts](review-rerun/README.md). To regenerate Figure 2 from the published summary, use the [macOS rendering command](review-rerun/README.md#verify-the-aggregate-results).
 
 ## Verification & ownership
 
